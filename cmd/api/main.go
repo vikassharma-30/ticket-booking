@@ -8,10 +8,10 @@ import (
 	"go.uber.org/dig"
 
 	// Import our packages
-	"github.com/vikas/ticket-booking/internal/adapters/http"
-	"github.com/vikas/ticket-booking/internal/adapters/http/handlers"
-	"github.com/vikas/ticket-booking/internal/adapters/repository/memory"
-	"github.com/vikas/ticket-booking/internal/core"
+	"github.com/vikassharma-30/ticket-booking/internal/adapters/http"
+	"github.com/vikassharma-30/ticket-booking/internal/adapters/http/handlers"
+	"github.com/vikassharma-30/ticket-booking/internal/adapters/repository/memory"
+	"github.com/vikassharma-30/ticket-booking/internal/core"
 )
 
 // UBER DIG AND DEPENDENCY INJECTION

@@ -4,8 +4,8 @@ package memory
 // 	"context"
 // 	"sync"
 //
-// 	"github.com/vikas/ticket-booking/internal/domain"
-// 	"github.com/vikas/ticket-booking/internal/ports"
+// 	"github.com/vikassharma-30/ticket-booking/internal/domain"
+// 	"github.com/vikassharma-30/ticket-booking/internal/ports"
 // )
 
 // PRACTICE TEMPLATE: In-Memory User Repository

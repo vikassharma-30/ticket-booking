@@ -2,7 +2,7 @@ package http
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/vikas/ticket-booking/internal/adapters/http/handlers"
+	"github.com/vikassharma-30/ticket-booking/internal/adapters/http/handlers"
 )
 
 // ROUTER SETUP

@@ -2,7 +2,7 @@ package ports
 
 import (
 	"context"
-	"github.com/vikas/ticket-booking/internal/domain"
+	"github.com/vikassharma-30/ticket-booking/internal/domain"
 )
 
 // SERVICE PORTS (PRIMARY PORTS)

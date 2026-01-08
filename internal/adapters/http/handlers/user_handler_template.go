@@ -4,8 +4,8 @@ package handlers
 // 	"net/http"
 //
 // 	"github.com/gin-gonic/gin"
-// 	"github.com/vikas/ticket-booking/internal/domain"
-// 	"github.com/vikas/ticket-booking/internal/ports"
+// 	"github.com/vikassharma-30/ticket-booking/internal/domain"
+// 	"github.com/vikassharma-30/ticket-booking/internal/ports"
 // )
 
 // PRACTICE TEMPLATE: User HTTP Handler
